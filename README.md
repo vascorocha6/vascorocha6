@@ -1,58 +1,73 @@
-# Hi, I'm Vasco Rocha
 
-### Data Analytics | Python | SQL | Power BI | Football Analytics
+# Vasco Rocha
 
-I'm an MSc graduate in **Electrical and Computer Engineering** transitioning into **Data Analytics and Data Science**, with a particular interest in applying data to football.
+**Electrical & Computer Engineer | Artificial Intelligence | Data Science | Football Analytics**
 
-My engineering background has given me experience working with **Python, data processing, databases, software development and real-world operational data**.
+## About Me
 
-I'm currently developing my data portfolio while expanding my skills in analytics, machine learning and football data.
+Electrical and Computer Engineer with an MSc in Automation and Robotics from FEUP, working at the intersection of engineering, software, artificial intelligence and data.
 
-## Tech Stack
+Currently developing AI and industrial software solutions at Progresso – Technology for Industry, while pursuing a Master's in Big Data Applied to Football at Sports Data Campus.
 
-**Data & Programming**  
-Python · SQL · pandas · NumPy · Excel
+Combining technical expertise with practical football experience as a youth football coach and player.
 
-**Data Visualization**  
-Power BI · Matplotlib
+## Professional Experience
 
-**Databases**  
-PostgreSQL · MySQL
+**Progresso – Technology for Industry**  
+Automation & Software Engineer  
+*September 2025 – Present*
 
-**Tools**  
-Git · GitHub · Jupyter Notebook · VS Code · Streamlit
+Artificial intelligence, CAD automation, Python development, industrial data integration and automation systems.
 
-**Currently developing**  
-Machine Learning · Data Science · AI · Football Analytics
+**FC Arouca**  
+Assistant Coach — U14  
+*August 2025 – Present*
 
-## Projects
+Match and opposition analysis, tactical analysis, training planning and player development.
 
-I'm currently developing data projects focused on:
+**SARKKIS – Robotics**  
+Master's Thesis Intern — Robotics & Data Analysis  
+*February 2025 – July 2025*
 
-- Data Analytics & Business Intelligence
-- Exploratory Data Analysis
-- Data Visualization
-- Machine Learning
-- Football Analytics
+Experimental data analysis, statistical validation and comparison of localization systems for mobile robots.
 
-Projects will be added here as they are completed.
+**Vimétrica – Visão Artificial**  
+Computer Vision Intern  
+*January 2023 – June 2023*
 
-## Football & Data
+Development of machine vision solutions for automated industrial inspection using image processing and C++.
 
-Alongside my engineering background, I am involved in football as both a **player and youth coach**.
+## Education
 
-My long-term goal is to combine **technology, data and football**, using analytics to support decision-making in areas such as **performance, scouting and match analysis**.
+**Sports Data Campus**  
+Master's in Big Data Applied to Football  
+*2026 – Present*
 
-## Currently Learning
+**Faculty of Engineering — University of Porto (FEUP)**  
+MSc in Electrical and Computer Engineering — Automation and Robotics  
+*2023 – 2025*
 
-- Advanced Data Analytics
-- Machine Learning
-- Power BI
-- Football Data Analysis
-- Big Data Applied to Football
+BSc in Electrical and Computer Engineering  
+*2020 – 2023*
 
-## Connect with me
+## Technical Skills
 
-**LinkedIn:** [Vasco Rocha](https://www.linkedin.com/in/vascorocha6)
+| Area | Technologies |
+| --- | --- |
+| Programming & Data | Python · SQL · C++ · MATLAB · pandas · NumPy |
+| Data Visualization | Power BI · Matplotlib · Excel |
+| AI & Computer Vision | Machine Learning · LLMs · Computer Vision · Image Processing |
+| Software & Databases | Git · GitHub · Django · Streamlit · MySQL · PostgreSQL · Jupyter |
+| Engineering & Automation | Robotics · PLC · SCADA · OPC UA · Modbus · TIA Portal |
 
-**GitHub:** [vascorocha6](https://github.com/vascorocha6)
+## Areas of Interest
+
+- Football Analytics & Scouting
+- Match & Performance Analysis
+- Artificial Intelligence & Machine Learning
+- Data Science & Visualization
+- Robotics & Industrial Automation
+
+## Connect with Me
+
+[LinkedIn](https://www.linkedin.com/in/vascorocha6)
